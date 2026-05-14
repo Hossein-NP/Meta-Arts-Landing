@@ -1,0 +1,201 @@
+/* =====================================================
+
+🎨 COLORS
+
+----------------------------------------------------- */
+
+/* Text colors */
+
+.text-brand { color: var(--color-brand); }
+
+.text-gray-500 { color: var(--color-gray-500); }
+
+.text-white-50 { color: var(--color-white-50) }
+
+/* Background colors */
+
+.bg-orange { background-color: var(--color-brand); }
+
+.bg-orange-100-5 { background-color: var(--color-brand-100-5); }
+
+.bg-main { background: linear-gradient(90deg, #7011AD 0%, #BC0505 49.31%, #FC630F 100%); }
+
+/* Border colors */
+
+.border-orange { border-color: var(--color-brand) !important; }
+
+/* =====================================================
+
+✍️ TYPOGRAPHY
+
+----------------------------------------------------- */
+
+/* Font sizes */
+
+.fs-xs { font-size: 12px; }
+
+.fs-sm { font-size: 14px; }
+
+.fs-base { font-size: 16px; }
+
+.fs-4-5 { font-size: 18px; }
+
+.fs-5 { font-size: 20px; }
+
+.fs-6 { font-size: 24px !important;  }
+
+.fs-14 { font-size: 56px; }
+
+
+/* Font families */
+
+.font-kalameh-light { font-family: "Kalameh light"; }
+
+.font-kalameh-medium { font-family: "Kalameh medium"; }
+
+.font-kalameh-bold { font-family: "Kalameh bold"; }
+
+.font-kalameh-black { font-family: "Kalameh black"; }
+
+.font-poppins-regular { font-family: "Poppins Regular"; }
+
+/* Font weight */
+
+.fw-300 { font-weight: 300; }
+
+.fw-700 { font-weight: 700; }
+
+
+/* Line heights */
+
+.leading-4-5 { line-height: 18px; }
+
+.leading-5 { line-height: 20px; }
+
+.leading-6 { line-height: 24px; }
+
+.leading-8 { line-height: 32px; }
+
+.leading-12-5 { line-height: 50px; }
+
+
+/* =====================================================
+
+🧩 LAYOUT & DISPLAY
+
+----------------------------------------------------- */
+
+/* Flex utilities */
+
+.flex-center {
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+}
+
+/* Gaps (4px scale) */
+
+.gap-2-5 { gap: 10px; } /* 2.5 * 4px */
+
+.gap-6 { gap: 24px; } /* 2.5 * 4px */
+
+.gap-8 { gap: 32px; } /* 8 * 4px */
+
+.gap-10 { gap: 40px; } /* 10 * 4px */
+
+.gap-15 { gap: 60px; } /* 15 * 4px */
+
+/* =====================================================
+
+📐 SIZE & SPACING
+
+----------------------------------------------------- */
+
+/* Fixed sizes */
+
+.size-5 { width: 20px; height: 20px; } /* 5 * 4px */
+
+.size-6 { width: 24px; height: 24px; } /* 6 * 4px */
+
+.size-7 { width: 28px; height: 28px; } /* 7 * 4px */
+
+.size-8 { width: 32px; height: 32px; } /* 8 * 4px */
+
+/* Width/Height */
+
+.h-16 { height: 64px; } /* 16 * 4px */
+
+.w-46 { width: 184px; } /* 46 * 4px */
+
+.w-95 { width: 95%; } 
+
+.w-98-5 { width: 394px; } 
+
+
+/* Margins (top/right) */
+
+.mt-3 { margin-top: 12px; } /* 8 * 4px */
+
+.mb-6 { margin-bottom: 24px; } /* 8 * 4px */
+
+.mt-8 { margin-top: 32px; } /* 8 * 4px */
+
+.mt-10 { margin-top: 40px; } /* 10 * 4px */
+
+.mt-17 { margin-top: 68px; } /* 17 * 4px */
+
+.mr-20 { margin-right: 80px; } /* 20 * 4px */
+
+.mr-30 { margin-right: 120px; }/* 30 * 4px */
+
+/* Padding (logical and symmetric) */
+
+.px-2-5 { padding-inline: 10px; } /* RTL/LTR-safe */
+
+.pe-1 { padding-inline-end: 4px; } /* RTL/LTR-safe */
+
+.px-5 { padding-inline: 20px; } 
+
+.pe-7 { padding-inline-end: 28px; } /* RTL/LTR-safe */
+
+.px-7 { padding-inline: 28px; } /* left & right */
+
+/* =====================================================
+
+🧱 INTERACTION & EFFECTS
+
+----------------------------------------------------- */
+
+.cursor-pointer { cursor: pointer; }
+
+/* Line clamp (single-line ellipsis) */
+
+.line-clamp-1 {
+
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  -webkit-line-clamp: 1;
+  line-clamp: 1;
+
+}
+
+/* Rotation */
+
+.rotate-90 {
+
+  transform: rotate(90deg);
+
+}
+
+/* ===================================================== 🧹 BROWSER COMPAT NOTES
+line-clamp still needs -webkit- prefixes for WebKit.
+Use logical properties (padding-inline, padding-inline-end)
+to better support both LTR and RTL.
+
+Legacy vendor prefixes for transform are unnecessary for
+modern browsers, so removed for cleanliness.
+
+----------------------------------------------------- */

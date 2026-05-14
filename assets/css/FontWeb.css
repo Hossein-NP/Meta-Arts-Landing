@@ -1,0 +1,44 @@
+@font-face {
+	font-family: 'Kalameh light';
+	src: url(../fonts/Kalameh-light.woff2) format('woff2'),
+	url(../fonts/Kalameh-light.woff) format('woff');
+	font-weight: 100;
+	font-style: normal;
+	font-display: auto;
+}
+
+@font-face {
+	font-family: 'Kalameh medium';
+	src: url(../fonts/Kalameh-medium.woff2) format('woff2'),
+	url(../fonts/Kalameh-medium.woff) format('woff');
+	font-weight: normal;
+	font-style: normal;
+	font-display: auto;
+}
+
+@font-face {
+	font-family: 'Kalameh bold';
+	src: url(../fonts/Kalameh-bold.woff2) format('woff2'),
+	url(../fonts/Kalameh-bold.woff) format('woff');
+	font-weight: bold;
+	font-style: normal;
+	font-display: auto;
+}
+
+@font-face {
+	font-family: 'Kalameh black';
+	src: url(../fonts/Kalameh-black.woff2) format('woff2'),
+	url(..fonts/Kalameh-black.woff) format('woff');
+	font-weight: 900;
+	font-style: normal;
+	font-display: auto;
+}
+@font-face {
+    font-family: 'Poppins Regular';
+    src: local('Poppins Regular'), local('Poppins-Regular'),
+        url('../fonts/Poppins-Regular.woff2') format('woff2'),
+        url('../fonts/Poppins-Regular.woff') format('woff');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}

@@ -1,0 +1,68 @@
+/* =====================================================
+   📱 RESPONSIVE UTILITIES
+   -----------------------------------------------------
+   Utility classes applied at specific breakpoints.
+   Breakpoints follow a Bootstrap-like scale:
+   lg = ≥992px
+   xl = ≥1200px
+   2xl = ≥1400px
+   ===================================================== */
+
+
+/* =====================================================
+   📏 LG (≥992px)
+   Medium-to-large screens (laptops, wide tablets)
+   ----------------------------------------------------- */
+@media (min-width: 992px) {
+
+  /* Font sizes */
+  .lg-fs-16 { font-size: 16px; }
+  .lg-fs-18 { font-size: 18px; }
+
+  /* Width utilities */
+  .lg-w-75 { width: 75%; }
+
+  /* Margin utilities */
+  .lg-mr-16 { margin-right: 76px; }
+
+  /* Gap / spacing utilities */
+  .lg-gap-8 { gap: 32px; }
+  
+}
+
+
+/* =====================================================
+   🖥️ XL (≥1200px)
+   Large desktops and wide screens
+   ----------------------------------------------------- */
+@media (min-width: 1200px) {
+
+  /* Font sizes */
+  .fs-xl-16 { font-size: 16px; }
+  .fs-xl-18 { font-size: 18px; }
+
+  /* Font size  */
+  .fs-xl-8 { font-size: 32px !important; }
+
+  /* Line heights */
+  .leading-xl-6 { line-height: 24px; }
+  .leading-xl-8 { line-height: 32px !important; }
+
+  /* Gaps */
+  .xl-gap-15 { gap: 60px; }
+
+}
+
+
+/* =====================================================
+   🖥️💎 2XL (≥1400px)
+   Extra large desktops / ultra-wide layouts
+   ----------------------------------------------------- */
+@media (min-width: 1400px) {
+
+  /* Margin utilities */
+  .xl-mr-30 {
+    margin-right: 120px !important;
+  }
+
+}

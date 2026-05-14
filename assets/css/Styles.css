@@ -1,0 +1,218 @@
+/* =====================================================
+
+📦 CSS IMPORTS
+
+----------------------------------------------------- */
+
+@import url(Reset.css);
+
+@import url(Variables.css);
+
+@import url(Utilities.css);
+
+@import url(Media.css);
+
+@import url(Components.css);
+
+/* =====================================================
+
+▶️ APP STYLES
+
+----------------------------------------------------- */
+
+/* =====================================================
+
+1️⃣ HEADER
+
+----------------------------------------------------- */
+
+/* Creat background shape for header  */
+.header::before {
+  content: "";
+  position: absolute;
+  width: 904px;
+  height: 879px;
+  top: -300px;
+  right: -200px;
+  opacity: 0.9;
+  border-radius: 9999px;
+  background-image: radial-gradient( #3D0D5861 38%, #070F1C00 0%);
+  filter: blur(100px);
+  z-index: -1;
+}
+
+.is-active {
+  color: var(--color-brand);
+}
+
+/* Creat clickable area  */
+.nav-menu { height: 50px; }
+
+.nav-menu li { height: 100%; }
+
+/* Hover styles for desktop devices only */
+
+@media (hover: hover) and (pointer: fine) {
+
+.nav-menu a:hover {
+
+  color: var(--color-brand);
+  transition: color 0.1s ease-in-out;
+
+  }
+
+}
+
+/* =====================================================
+
+📱 MOBILE NAVIGATION (Side Menu)
+
+----------------------------------------------------- */
+
+/* Container: mobile menu closed */
+
+.nav-mobo {
+  position: fixed;
+  z-index: 999;
+  top: 0;
+  right: -290px;
+  bottom: 0;
+  width: 260px;
+  height: 100vh;
+  background: var(--color-dark-blue);
+
+  /* Background blur (modern browsers) */
+  /* -webkit-backdrop-filter: blur(20px);
+  backdrop-filter: blur(20px); */
+
+  /* Visual styling */
+  box-shadow: 0 0 25px rgba(255, 80, 20, 0.7);
+  border-left: 2px solid rgba(255, 100, 0, 0.5);
+
+  /* Slide-in animation */
+  transition: right 0.4s ease-out;
+}
+
+/* Menu open state */
+
+.nav-mobo--show {
+  right: 0;
+}
+
+/* =====================================================
+
+📄 MOBILE NAVIGATION > LIST
+
+----------------------------------------------------- */
+
+.nav-mobo ul {
+  margin-top: 2rem;
+}
+
+/* Mobile nav links */
+
+.nav-mobo ul li a {
+  display: block;
+  margin-bottom: 1rem;
+  font-size: 0.8rem;
+  color: #fff;
+  transition: 0.25s;
+}
+
+/* =====================================================
+
+👤 MOBILE NAVBAR > USER PROFILE
+
+----------------------------------------------------- */
+
+.user-profile {
+  background-color: var(--color-brand-100-5);
+}
+
+.user-profile__img {
+  width: 50px;
+  height: 50px;
+  border: 2px solid rgba(255, 120, 0, 0.4) !important;
+}
+
+/* =====================================================
+
+📌 MOBILE NAV > ACTIVE-LINE DECORATION
+
+----------------------------------------------------- */
+
+.nav-mobo__menu li a::after {
+  content: “”;
+  display: block;
+  position: absolute;
+
+  /* Line style */
+  background-color: var(--color-brand);
+  width: 4px;
+  height: 2px;
+  border-radius: 10px;
+
+  /* Positioning */
+  right: -10px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.hero-header__right-inputs form {
+  border: 1px solid var(--color-white-50);
+}
+
+.hero-header__right-inputs input {
+  background-color: transparent;
+  border: none;
+  color: var(--color-white-50);
+}
+
+.hero-header__right-inputs input:focus {
+  outline: none;
+}
+
+.hero-header__right-inputs input::placeholder {
+  font-family: var(font-kalameh-light);
+  font-size: 20px;
+  color: var(--color-white-30);
+}
+
+/* =====================================================
+
+📌 OVERLAY EFFECT
+
+----------------------------------------------------- */
+
+/* =====================================================
+   🌫️ OVERLAY
+   -----------------------------------------------------
+   Full-screen overlay with blur backdrop effect
+   ===================================================== */
+
+.overlay {
+  opacity: 0;
+  visibility: hidden;
+
+  /*Positioning*/
+  position: fixed;
+  z-index: 998;
+  inset: 0; /*top:0; right:0; bottom:0; left:0; */
+
+  /* Back ground layer */
+  background-color: rgba(0, 0, 0, 0.3);
+
+  /* Glass/ blur effect*/
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(1px);
+
+  /*Show animation*/
+  transition: all 0.3s ease-out;
+}
+
+/* Overlay open state */
+
+.overlay--show {
+  opacity: 1;
+  visibility: visible;
+}

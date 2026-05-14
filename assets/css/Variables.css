@@ -1,0 +1,48 @@
+/* =====================================================
+   🎨 DESIGN TOKENS
+   -----------------------------------------------------
+   Global CSS variables used across the entire project
+   ===================================================== */
+
+:root {
+
+  /* =====================================================
+     🌈 COLOR PALETTE
+     -----------------------------------------------------
+     Core colors used for UI elements, text, and states
+     ===================================================== */
+
+  /* Primary brand color */
+  --color-brand: rgb(255, 60, 0);
+
+  /* Dark background color */
+  --color-dark-blue: rgb(7, 16, 29);
+
+  /* Neutral colors */
+  --color-gray-500: rgb(148, 148, 148);
+
+  /* White color with 0.5, 0.3 opacity */
+  --color-white-50: rgba(255, 255, 255, 0.5);
+  --color-white-30: rgba(255, 255, 255, 0.3);
+
+
+  /* Accent / state colors */
+  --color-green-100: rgba(198, 248, 186, 1);
+
+  /* Header shape bg colors  */
+  --color-fuchsia-950: rgba(61, 13, 88, 0.38);
+  --color-slate-950: rgba(7, 15, 28, 0);
+
+  /* =====================================================
+     🎨 COLOR VARIANTS
+     -----------------------------------------------------
+     Transparent / UI overlay versions of base colors
+     ===================================================== */
+
+  /* Orange with low opacity (used for subtle backgrounds) */
+  --color-brand-100-5: rgba(255, 100, 0, 0.08);
+
+  /* Dark with low opacity (used for subtle backgrounds) */
+  --color-dark-25: rgba(0, 0, 0, 0.25)
+  
+}
